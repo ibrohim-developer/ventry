@@ -1,0 +1,36 @@
+# deps
+node_modules/
+.pnp.*
+.yarn/
+
+# build outputs
+.next/
+out/
+dist/
+build/
+.strapi/
+
+# strapi
+apps/cms/.tmp/
+apps/cms/.cache/
+apps/cms/public/uploads/
+apps/cms/exports/
+apps/cms/data/
+
+# env
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# editor / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,38 @@
+{
+  "kind": "collectionType",
+  "collectionName": "decorations",
+  "info": {
+    "singularName": "decoration",
+    "pluralName": "decorations",
+    "displayName": "Decoration",
+    "description": "Decorative add-ons offered by a location"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "pricePerUnit": {
+      "type": "decimal"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "location": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::location.location",
+      "inversedBy": "decorations"
+    },
+    "owner": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    }
+  }
+}

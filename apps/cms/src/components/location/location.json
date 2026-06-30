@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_location_locations",
+  "info": {
+    "displayName": "Location",
+    "icon": "map-marker"
+  },
+  "options": {},
+  "attributes": {
+    "city": { "type": "string" },
+    "district": { "type": "string" },
+    "addressLine": { "type": "string" },
+    "lat": { "type": "decimal" },
+    "lng": { "type": "decimal" }
+  }
+}

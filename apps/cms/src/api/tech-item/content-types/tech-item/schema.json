@@ -1,0 +1,41 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tech_items",
+  "info": {
+    "singularName": "tech-item",
+    "pluralName": "tech-items",
+    "displayName": "Tech Item",
+    "description": "Equipment / tech add-ons offered by a location"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "pricePerUnit": {
+      "type": "decimal"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "location": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::location.location",
+      "inversedBy": "techItems"
+    },
+    "owner": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    }
+  }
+}

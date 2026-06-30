@@ -1,0 +1,704 @@
+{
+  "site": {
+    "name": "Ventry",
+    "tagline": "Find and book event venues across Uzbekistan"
+  },
+  "metadata": {
+    "title": "Ventry — Event venues",
+    "description": "Find and book wedding halls, restaurants and conference rooms across Uzbekistan."
+  },
+  "nav": {
+    "home": "Home",
+    "venues": "Venues",
+    "owner": "For owners",
+    "login": "Sign in",
+    "register": "Sign up",
+    "account": "Account",
+    "logout": "Sign out"
+  },
+  "search": {
+    "city": "City",
+    "anyCity": "All cities",
+    "type": "Type",
+    "anyType": "All types",
+    "date": "Date",
+    "guests": "Guests",
+    "search": "Search",
+    "filters": "Filters",
+    "capacity": "Capacity",
+    "price": "Price (UZS)",
+    "amenities": "Amenities",
+    "reset": "Reset",
+    "showMap": "Show on map",
+    "hideMap": "Hide map",
+    "noResults": "No results. Try adjusting your filters."
+  },
+  "venueTypes": {
+    "wedding_hall": "Wedding hall",
+    "restaurant_cafe": "Restaurant & café",
+    "conference": "Conference hall",
+    "outdoor": "Outdoor"
+  },
+  "venue": {
+    "from": "from",
+    "capacity": "Capacity",
+    "guests": "guests",
+    "people": "people",
+    "address": "Address",
+    "amenities": "Amenities",
+    "description": "Description",
+    "location": "Location",
+    "bookNow": "Booking request",
+    "contactOwner": "Contact owner"
+  },
+  "booking": {
+    "title": "Booking request",
+    "eventDate": "Event date",
+    "guestCount": "Number of guests",
+    "eventType": "Event type",
+    "contactName": "Full name",
+    "contactPhone": "Phone number",
+    "contactEmail": "Email",
+    "message": "Additional notes",
+    "submit": "Submit",
+    "success": "Request sent! The venue owner will be in touch soon.",
+    "error": "Submission failed. Please try again."
+  },
+  "auth": {
+    "login": "Sign in",
+    "register": "Sign up",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full name",
+    "phone": "Phone number",
+    "iAmOwner": "I am a venue owner",
+    "submit": "Continue",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?"
+  },
+  "account": {
+    "title": "My requests",
+    "empty": "No requests yet.",
+    "status": {
+      "new": "New",
+      "contacted": "Contacted",
+      "confirmed": "Confirmed",
+      "declined": "Declined",
+      "cancelled": "Cancelled"
+    }
+  },
+  "owner": {
+    "dashboard": "Dashboard",
+    "myVenues": "My venues",
+    "addVenue": "Add venue",
+    "incomingRequests": "Incoming requests",
+    "status": {
+      "draft": "Draft",
+      "pending_review": "Pending review",
+      "published": "Published",
+      "rejected": "Rejected"
+    }
+  },
+  "home": {
+    "heroTitle": "The perfect place for your event",
+    "heroSubtitle": "Wedding halls, restaurants, conference rooms and more — all in one place",
+    "categoriesTitle": "Venue types",
+    "featuredTitle": "Featured venues"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "reset": "Reset",
+    "all": "All",
+    "decrease": "Decrease",
+    "increase": "Increase"
+  },
+  "dashboard": {
+    "nav": {
+      "overview": "Overview",
+      "requests": "Requests",
+      "events": "Events",
+      "customers": "Customers",
+      "changelog": "Changelog",
+      "menus": "Menus",
+      "decorations": "Decorations",
+      "tech": "Tech & equipment",
+      "groups": {
+        "general": "General",
+        "event": "Event",
+        "catalog": "Catalog"
+      },
+      "eventNav": {
+        "overview": "Overview",
+        "date": "Date & guests",
+        "menu": "Menu",
+        "tech": "Tech & equipment",
+        "decoration": "Decorations",
+        "pdf": "PDF / Print"
+      }
+    },
+    "navbar": {
+      "searchPlaceholder": "Search...",
+      "searchAria": "Search",
+      "themeToggle": "Toggle theme",
+      "languageSwitcher": "Change language"
+    },
+    "userMenu": {
+      "guest": "Guest",
+      "profile": "Profile",
+      "settings": "Settings",
+      "logout": "Logout",
+      "menuAria": "User menu"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "aria": "Notifications",
+      "items": {
+        "newBookingTitle": "New booking request",
+        "newBookingDesc": "Asror sent a request for Toy Hall.",
+        "customerMessageTitle": "Customer message",
+        "customerMessageDesc": "Dilshod replied to your message.",
+        "eventReminderTitle": "Event reminder",
+        "eventReminderDesc": "Wedding event in 2 days."
+      }
+    },
+    "overview": {
+      "title": "Overview",
+      "subtitle": "Welcome back, here is a quick snapshot of your workspace.",
+      "stats": {
+        "upcomingEvents": "Upcoming events",
+        "activeLocations": "Active locations",
+        "customers": "Customers",
+        "totalBookings": "Total bookings"
+      },
+      "header": {
+        "range": "Last 30 days",
+        "newEvent": "New event",
+        "ranges": {
+          "7d": "Last 7 days",
+          "14d": "Last 14 days",
+          "30d": "Last 30 days",
+          "6m": "Last 6 months",
+          "1y": "Last year"
+        }
+      },
+      "trends": {
+        "vsLastMonth": "vs last month",
+        "newThisQuarter": "new this quarter",
+        "thisMonth": "this month"
+      },
+      "chart": {
+        "title": "Bookings over time",
+        "subtitle": "Confirmed bookings, last 8 months"
+      },
+      "week": {
+        "title": "This week",
+        "subtitle": "Slot availability across locations",
+        "free": "Free",
+        "booked": "Booked"
+      },
+      "events": {
+        "title": "Upcoming events",
+        "viewAll": "View all",
+        "empty": "No upcoming events yet.",
+        "status": {
+          "scheduled": "Scheduled",
+          "ongoing": "Ongoing",
+          "completed": "Completed",
+          "cancelled": "Cancelled"
+        }
+      },
+      "activity": {
+        "title": "Recent activity"
+      }
+    },
+    "events": {
+      "title": "Events",
+      "description": "All events scheduled across your locations.",
+      "newAction": "New event",
+      "searchPlaceholder": "Search events...",
+      "statusPlaceholder": "Status",
+      "allStatuses": "All statuses",
+      "cityPlaceholder": "City",
+      "allCities": "All cities",
+      "empty": "No events found.",
+      "columns": {
+        "id": "ID",
+        "name": "Name",
+        "type": "Type",
+        "date": "Date",
+        "location": "Location",
+        "guests": "Guests",
+        "status": "Status"
+      },
+      "rowActions": {
+        "view": "View",
+        "edit": "Edit",
+        "cancel": "Cancel"
+      },
+      "status": {
+        "scheduled": "Scheduled",
+        "ongoing": "Ongoing",
+        "completed": "Completed",
+        "cancelled": "Cancelled"
+      },
+      "timeSlot": {
+        "am": "Morning",
+        "pm": "Evening"
+      },
+      "new": {
+        "steps": {
+          "basics": "Your event",
+          "packages": "Packages"
+        },
+        "step1": {
+          "name": {
+            "title": "Event name",
+            "description": "Give this event a memorable name.",
+            "label": "Name",
+            "placeholder": "e.g. Asror's Wedding"
+          },
+          "location": {
+            "title": "Which location?",
+            "description": "Pick the venue where the event will be held.",
+            "placeholder": "Select a location"
+          },
+          "occasion": {
+            "title": "What's the occasion?",
+            "description": "Choose the type that best fits the event."
+          },
+          "date": {
+            "title": "When should it take place?",
+            "description": "Booked dates at the chosen location are disabled."
+          },
+          "guests": {
+            "title": "How many guests do you expect?",
+            "description": "You can adjust this later."
+          },
+          "message": {
+            "title": "Message",
+            "description": "Add any notes or special requests for this event.",
+            "label": "Message",
+            "placeholder": "e.g. Vegetarian menu options, terrace access for the ceremony…"
+          }
+        },
+        "step2": {
+          "optionalHint": "All sections are optional — pick only what you want.",
+          "menu": {
+            "title": "Menu",
+            "description": "Pick one of the menus offered by this location."
+          },
+          "tech": {
+            "title": "Tech & equipment",
+            "description": "Add any extra equipment you need for the event."
+          },
+          "decoration": {
+            "title": "Decorations",
+            "description": "Add decorative options for the event."
+          }
+        },
+        "menu": {
+          "empty": "No menus available for this location yet. You can create the event without one.",
+          "loading": "Loading menus…",
+          "perPerson": "p.P."
+        },
+        "tech": {
+          "empty": "No additional tech available for this location.",
+          "loading": "Loading equipment…",
+          "perUnit": "/ pc.",
+          "alreadyIncluded": {
+            "title": "Already included",
+            "description": "These items are included in the room price — no extra charge."
+          }
+        },
+        "decoration": {
+          "empty": "No decorations available for this location yet.",
+          "loading": "Loading decorations…",
+          "perUnit": "/ pc."
+        },
+        "calendar": {
+          "weekdays": {
+            "mon": "Mon",
+            "tue": "Tue",
+            "wed": "Wed",
+            "thu": "Thu",
+            "fri": "Fri",
+            "sat": "Sat",
+            "sun": "Sun"
+          },
+          "legend": {
+            "free": "Free",
+            "booked": "Booked",
+            "selected": "Selected",
+            "past": "Past",
+            "hours": "Morning 09:00–14:00 · Evening 17:00–23:00"
+          },
+          "slots": {
+            "morning": "Morning",
+            "evening": "Evening",
+            "morningHours": "09:00 – 14:00",
+            "eveningHours": "17:00 – 23:00",
+            "free": "Free",
+            "booked": "Booked",
+            "selected": "Selected"
+          },
+          "today": "Today",
+          "noSlot": "No slot selected",
+          "summarySlot": "{slot} · {date}"
+        },
+        "summary": {
+          "title": "Your event",
+          "edit": "Edit",
+          "guestsCount": "{count, plural, =1 {# guest} other {# guests}}",
+          "costTitle": "Estimated cost",
+          "perPerson": "p.P.",
+          "totalFrom": "Total: from"
+        },
+        "nav": {
+          "back": "Back",
+          "next": "Next",
+          "create": "Create event"
+        },
+        "errors": {
+          "nameRequired": "Name is required (min 2 characters)",
+          "locationRequired": "Please select a location",
+          "dateRequired": "Please pick a date",
+          "submitFailed": "Could not create event. Please try again."
+        }
+      },
+      "occasions": {
+        "wedding": "Wedding",
+        "conference": "Conference",
+        "birthday": "Birthday",
+        "summer": "Summer party",
+        "evening": "Evening event",
+        "other": "Other"
+      },
+      "detail": {
+        "occasion": "Occasion",
+        "menu": "Menu",
+        "tech": "Tech & equipment",
+        "cost": "Estimated cost",
+        "noMenu": "No menu selected yet.",
+        "noTech": "No equipment selected yet.",
+        "perPerson": "p.P.",
+        "totalFrom": "Total: from",
+        "techTotal": "Total",
+        "eventNo": "Event #{id}",
+        "statGuests": "Guests",
+        "statCostPerPerson": "Cost / person",
+        "statEstimatedTotal": "Estimated total",
+        "costMenuLine": "Menu · {guests} × {price} som",
+        "costNote": "{price} som per person · individually adjustable",
+        "timelineTitle": "Status",
+        "timelineCreated": "Created",
+        "timelineCurrent": "current",
+        "timelineAfter": "After {date}",
+        "cancelDialog": {
+          "title": "Cancel event?",
+          "description": "Are you sure you want to cancel \"{name}\"? This will set the event status to \"Cancelled\".",
+          "confirm": "Yes, cancel",
+          "dismiss": "Back"
+        }
+      },
+      "pdf": {
+        "title": "Event summary",
+        "subtitle": "Printable version of the event details.",
+        "openAction": "Print / Export PDF",
+        "generated": "Generated {date}"
+      },
+      "edit": {
+        "saved": "Saved",
+        "saveFailed": "Could not save changes. Please try again.",
+        "date": {
+          "title": "Date & guests",
+          "description": "Change when the event takes place and how many guests are expected."
+        },
+        "menu": {
+          "title": "Menu",
+          "description": "Change the menu offered at the event."
+        },
+        "tech": {
+          "title": "Tech & equipment",
+          "description": "Change the equipment selected for the event."
+        },
+        "decoration": {
+          "title": "Decorations",
+          "description": "Change the decorations selected for the event."
+        }
+      }
+    },
+    "location": {
+      "title": "Location",
+      "description": "Venues you manage and their booking activity.",
+      "newAction": "Add location",
+      "searchPlaceholder": "Search locations...",
+      "cityPlaceholder": "City",
+      "allCities": "All cities",
+      "capacityPlaceholder": "Capacity",
+      "anyCapacity": "Any capacity",
+      "capacitySmall": "Small (< 150)",
+      "capacityMedium": "Medium (150–299)",
+      "capacityLarge": "Large (300+)",
+      "empty": "No locations found.",
+      "columns": {
+        "id": "ID",
+        "name": "Name",
+        "city": "City",
+        "address": "Address",
+        "capacity": "Capacity",
+        "bookings": "Bookings"
+      },
+      "rowActions": {
+        "view": "View",
+        "edit": "Edit",
+        "delete": "Delete"
+      },
+      "onboarding": {
+        "title": "Set up your venue",
+        "subtitle": "Create your location to start managing events.",
+        "name": "Venue name",
+        "address": "Address",
+        "capacity": "Capacity",
+        "city": "City",
+        "cityNone": "Select a city (optional)",
+        "submit": "Create venue",
+        "submitting": "Creating…",
+        "error": "Could not create your venue. Please try again.",
+        "nameRequired": "Enter a venue name.",
+        "addressRequired": "Enter an address.",
+        "capacityInvalid": "Enter a capacity of at least 1."
+      }
+    },
+    "customers": {
+      "title": "Customers",
+      "description": "People who have booked or inquired about your venues.",
+      "newAction": "Add customer",
+      "searchPlaceholder": "Search customers...",
+      "activityPlaceholder": "Activity",
+      "allCustomers": "All customers",
+      "activityActive": "Active (3+ events)",
+      "activityCasual": "Casual (1–2 events)",
+      "activityNew": "New (no events)",
+      "sortPlaceholder": "Sort by",
+      "sortRecent": "Recently joined",
+      "sortOldest": "Oldest first",
+      "sortBookings": "Most events",
+      "sortName": "Name (A–Z)",
+      "empty": "No customers found.",
+      "columns": {
+        "id": "ID",
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "bookings": "Events",
+        "joined": "Joined"
+      },
+      "rowActions": {
+        "view": "View",
+        "message": "Message",
+        "remove": "Remove"
+      }
+    },
+    "menus": {
+      "title": "Menus",
+      "description": "Create the food & drink menus you can offer when planning events.",
+      "newAction": "Add menu",
+      "loading": "Loading…",
+      "loadError": "Failed to load menus",
+      "empty": "No menus yet. Add one to use it when creating events.",
+      "itemsTitle": "Menu items",
+      "noItems": "No items in this menu yet.",
+      "columns": {
+        "image": "Image",
+        "name": "Name",
+        "price": "Per person",
+        "item": "Item"
+      },
+      "rowActions": {
+        "edit": "Edit",
+        "delete": "Delete"
+      },
+      "form": {
+        "newTitle": "Add menu",
+        "editTitle": "Edit menu",
+        "name": "Name",
+        "description": "Description",
+        "items": "Items",
+        "addItem": "Add item",
+        "removeItem": "Remove item",
+        "price": "Price per person (som)",
+        "image": "Image",
+        "imageHint": "Change",
+        "save": "Save",
+        "cancel": "Cancel",
+        "nameRequired": "Enter a name (at least 2 characters).",
+        "priceInvalid": "Enter a valid price.",
+        "itemsRequired": "Add at least one item.",
+        "imageRequired": "Add an image."
+      }
+    },
+    "decorations": {
+      "title": "Decorations",
+      "description": "Create the decoration options you can offer when planning events.",
+      "newAction": "Add decoration",
+      "loading": "Loading…",
+      "loadError": "Failed to load decorations",
+      "empty": "No decorations yet. Add one to use it when creating events.",
+      "columns": {
+        "image": "Image",
+        "name": "Name",
+        "price": "Price"
+      },
+      "rowActions": {
+        "edit": "Edit",
+        "delete": "Delete"
+      },
+      "form": {
+        "newTitle": "Add decoration",
+        "editTitle": "Edit decoration",
+        "name": "Name",
+        "description": "Description",
+        "price": "Price (som)",
+        "image": "Image",
+        "imageHint": "Change",
+        "save": "Save",
+        "cancel": "Cancel",
+        "nameRequired": "Enter a name (at least 2 characters).",
+        "priceInvalid": "Enter a valid price.",
+        "imageRequired": "Add an image."
+      }
+    },
+    "tech": {
+      "title": "Tech & equipment",
+      "description": "Create the equipment you can offer when planning events.",
+      "newAction": "Add equipment",
+      "loading": "Loading…",
+      "loadError": "Failed to load equipment",
+      "empty": "No equipment yet. Add one to use it when creating events.",
+      "columns": {
+        "image": "Image",
+        "name": "Name",
+        "price": "Price"
+      },
+      "rowActions": {
+        "edit": "Edit",
+        "delete": "Delete"
+      },
+      "form": {
+        "newTitle": "Add equipment",
+        "editTitle": "Edit equipment",
+        "name": "Name",
+        "description": "Description",
+        "price": "Price (som)",
+        "image": "Image",
+        "imageHint": "Change",
+        "save": "Save",
+        "cancel": "Cancel",
+        "nameRequired": "Enter a name (at least 2 characters).",
+        "priceInvalid": "Enter a valid price.",
+        "imageRequired": "Add an image."
+      }
+    },
+    "changelog": {
+      "title": "Changelog",
+      "description": "Audit trail of every change made to events. Expand a row to see what changed.",
+      "export": "Export log",
+      "empty": "No changes found.",
+      "before": "Before",
+      "after": "After",
+      "tabs": {
+        "all": "All",
+        "created": "Created",
+        "edited": "Edited",
+        "deleted": "Deleted"
+      },
+      "actions": {
+        "created": "Created",
+        "edited": "Edited",
+        "deleted": "Deleted"
+      },
+      "columns": {
+        "action": "Action",
+        "event": "Event",
+        "manager": "Manager",
+        "when": "When",
+        "fields": "Fields",
+        "field": "Field"
+      }
+    },
+    "requests": {
+      "title": "Requests",
+      "description": "Event inquiries submitted through your booking form.",
+      "sortNewest": "Sort: Newest",
+      "export": "Export",
+      "empty": "No requests found.",
+      "noSelection": "No request selected.",
+      "guestsCount": "{count} guests",
+      "guestMessage": "Message from guest",
+      "close": "Close",
+      "sections": {
+        "contact": "Contact & time",
+        "event": "Event",
+        "payment": "Payment"
+      },
+      "tabs": {
+        "all": "All",
+        "new": "New",
+        "reviewing": "Reviewing",
+        "quoted": "Quoted",
+        "confirmed": "Confirmed",
+        "declined": "Declined"
+      },
+      "status": {
+        "new": "New",
+        "reviewing": "Reviewing",
+        "quoted": "Quoted",
+        "confirmed": "Confirmed",
+        "declined": "Declined"
+      },
+      "slot": {
+        "morning": "Morning",
+        "evening": "Evening"
+      },
+      "fields": {
+        "phone": "Phone",
+        "date": "Requested date",
+        "slot": "Time slot",
+        "menu": "Menu",
+        "tech": "Tech & equipment",
+        "guests": "Guests",
+        "total": "Full price",
+        "submitted": "Submitted"
+      },
+      "actions": {
+        "decline": "Decline",
+        "confirm": "Confirm"
+      },
+      "declineDialog": {
+        "title": "Decline this request?",
+        "description": "{name}'s request will be marked as declined. They'll be notified the requested slot is unavailable. This can't be undone.",
+        "confirm": "Decline request",
+        "cancel": "Cancel"
+      },
+      "confirmDialog": {
+        "title": "Confirm this booking?",
+        "description": "{name}'s request will be marked as confirmed and contracted, and added to your calendar.",
+        "confirm": "Confirm booking",
+        "cancel": "Cancel"
+      },
+      "banners": {
+        "confirmed": "Confirmed & contracted — added to your calendar.",
+        "declined": "Declined — requested slot was unavailable."
+      }
+    }
+  }
+}

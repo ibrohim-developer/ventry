@@ -1,0 +1,27 @@
+{
+  "name": "ventry",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Event venue search & booking platform for Central Asia / Uzbekistan",
+  "packageManager": "pnpm@10.28.2",
+  "scripts": {
+    "dev": "pnpm -r --parallel run dev",
+    "dev:web": "pnpm --filter web dev",
+    "dev:cms": "pnpm --filter cms develop",
+    "build": "pnpm -r run build",
+    "typecheck": "pnpm --filter web typecheck"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "better-sqlite3",
+      "sharp",
+      "esbuild",
+      "@swc/core",
+      "unrs-resolver",
+      "core-js-pure"
+    ]
+  }
+}

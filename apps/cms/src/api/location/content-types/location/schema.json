@@ -1,0 +1,71 @@
+{
+  "kind": "collectionType",
+  "collectionName": "locations",
+  "info": {
+    "singularName": "location",
+    "pluralName": "locations",
+    "displayName": "Location",
+    "description": "Locations / venues used in the dashboard"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "address": {
+      "type": "string",
+      "required": true
+    },
+    "capacity": {
+      "type": "integer",
+      "required": true,
+      "default": 0
+    },
+    "bookings": {
+      "type": "integer",
+      "default": 0
+    },
+    "city": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::city.city"
+    },
+    "coverPhoto": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "owner": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "events": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::event.event",
+      "mappedBy": "location"
+    },
+    "menus": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::menu.menu",
+      "mappedBy": "location"
+    },
+    "techItems": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::tech-item.tech-item",
+      "mappedBy": "location"
+    },
+    "decorations": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::decoration.decoration",
+      "mappedBy": "location"
+    }
+  }
+}

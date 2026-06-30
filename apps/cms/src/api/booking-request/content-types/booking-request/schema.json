@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "booking_requests",
+  "info": {
+    "singularName": "booking-request",
+    "pluralName": "booking-requests",
+    "displayName": "Booking Request"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "venue": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::venue.venue"
+    },
+    "user": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "eventDate": { "type": "date", "required": true },
+    "guestCount": { "type": "integer", "required": true },
+    "eventType": { "type": "string" },
+    "contactName": { "type": "string", "required": true },
+    "contactPhone": { "type": "string", "required": true },
+    "contactEmail": { "type": "email" },
+    "message": { "type": "text" },
+    "status": {
+      "type": "enumeration",
+      "enum": ["new", "contacted", "confirmed", "declined", "cancelled"],
+      "default": "new",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "kind": "collectionType",
+  "collectionName": "events",
+  "info": {
+    "singularName": "event",
+    "pluralName": "events",
+    "displayName": "Event",
+    "description": "Events scheduled at a location"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "eventDate": {
+      "type": "date",
+      "required": true
+    },
+    "timeSlot": {
+      "type": "enumeration",
+      "enum": ["am", "pm"],
+      "default": "pm"
+    },
+    "guests": {
+      "type": "integer",
+      "required": true,
+      "default": 0
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": ["scheduled", "ongoing", "completed", "cancelled"],
+      "default": "scheduled",
+      "required": true
+    },
+    "occasion": {
+      "type": "enumeration",
+      "enum": ["wedding", "conference", "birthday", "summer", "evening", "other"]
+    },
+    "message": {
+      "type": "text",
+      "maxLength": 2000
+    },
+    "location": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::location.location",
+      "inversedBy": "events"
+    },
+    "menu": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::menu.menu",
+      "inversedBy": "events"
+    },
+    "techSelections": {
+      "type": "json"
+    },
+    "decorationSelections": {
+      "type": "json"
+    },
+    "owner": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    }
+  }
+}

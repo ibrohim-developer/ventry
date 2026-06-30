@@ -1,0 +1,704 @@
+{
+  "site": {
+    "name": "Ventry",
+    "tagline": "Oʻzbekistondagi tadbir joylarini toping va band qiling"
+  },
+  "metadata": {
+    "title": "Ventry — Tadbir joylari",
+    "description": "Oʻzbekistondagi toʻyxona, restoran va konferens-zallarni toping va band qiling."
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "venues": "Joylar",
+    "owner": "Egalar uchun",
+    "login": "Kirish",
+    "register": "Roʻyxatdan oʻtish",
+    "account": "Profil",
+    "logout": "Chiqish"
+  },
+  "search": {
+    "city": "Shahar",
+    "anyCity": "Barcha shaharlar",
+    "type": "Turi",
+    "anyType": "Barcha turlar",
+    "date": "Sana",
+    "guests": "Mehmonlar soni",
+    "search": "Qidirish",
+    "filters": "Filtrlar",
+    "capacity": "Sigʻimi",
+    "price": "Narxi (UZS)",
+    "amenities": "Imkoniyatlar",
+    "reset": "Tozalash",
+    "showMap": "Xaritada koʻrsatish",
+    "hideMap": "Xaritani yashirish",
+    "noResults": "Hech narsa topilmadi. Filtrlarni oʻzgartirib koʻring."
+  },
+  "venueTypes": {
+    "wedding_hall": "Toʻyxona",
+    "restaurant_cafe": "Restoran va kafe",
+    "conference": "Konferens-zal",
+    "outdoor": "Ochiq havoda"
+  },
+  "venue": {
+    "from": "dan",
+    "capacity": "Sigʻimi",
+    "guests": "mehmon",
+    "people": "kishi",
+    "address": "Manzil",
+    "amenities": "Imkoniyatlar",
+    "description": "Tavsif",
+    "location": "Joylashuvi",
+    "bookNow": "Band qilish soʻrovi",
+    "contactOwner": "Egasiga yozish"
+  },
+  "booking": {
+    "title": "Band qilish soʻrovi",
+    "eventDate": "Tadbir sanasi",
+    "guestCount": "Mehmonlar soni",
+    "eventType": "Tadbir turi",
+    "contactName": "Ismi va familiyasi",
+    "contactPhone": "Telefon raqami",
+    "contactEmail": "Email",
+    "message": "Qoʻshimcha izoh",
+    "submit": "Yuborish",
+    "success": "Soʻrov yuborildi! Joy egasi tez orada siz bilan bogʻlanadi.",
+    "error": "Yuborishda xatolik. Iltimos, qaytadan urinib koʻring."
+  },
+  "auth": {
+    "login": "Kirish",
+    "register": "Roʻyxatdan oʻtish",
+    "email": "Email",
+    "password": "Parol",
+    "fullName": "Ismi va familiyasi",
+    "phone": "Telefon raqami",
+    "iAmOwner": "Men joy egasiman",
+    "submit": "Davom etish",
+    "noAccount": "Hisobingiz yoʻqmi?",
+    "haveAccount": "Hisobingiz bormi?"
+  },
+  "account": {
+    "title": "Mening soʻrovlarim",
+    "empty": "Hali soʻrov yuborilmagan.",
+    "status": {
+      "new": "Yangi",
+      "contacted": "Bogʻlanildi",
+      "confirmed": "Tasdiqlandi",
+      "declined": "Rad etildi",
+      "cancelled": "Bekor qilindi"
+    }
+  },
+  "owner": {
+    "dashboard": "Boshqaruv paneli",
+    "myVenues": "Mening joylarim",
+    "addVenue": "Yangi joy qoʻshish",
+    "incomingRequests": "Kelgan soʻrovlar",
+    "status": {
+      "draft": "Qoralama",
+      "pending_review": "Koʻrib chiqilmoqda",
+      "published": "Eʼlon qilindi",
+      "rejected": "Rad etildi"
+    }
+  },
+  "home": {
+    "heroTitle": "Tadbiringiz uchun mukammal joy",
+    "heroSubtitle": "Toʻyxona, restoran, konferens-zal va boshqa joylar — bir joyda",
+    "categoriesTitle": "Joy turlari",
+    "featuredTitle": "Mashhur joylar"
+  },
+  "common": {
+    "loading": "Yuklanmoqda...",
+    "error": "Xatolik yuz berdi",
+    "back": "Ortga",
+    "next": "Keyingisi",
+    "previous": "Oldingisi",
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "delete": "Oʻchirish",
+    "edit": "Tahrirlash",
+    "view": "Koʻrish",
+    "reset": "Tozalash",
+    "all": "Barchasi",
+    "decrease": "Kamaytirish",
+    "increase": "Ko'paytirish"
+  },
+  "dashboard": {
+    "nav": {
+      "overview": "Umumiy",
+      "requests": "Soʻrovlar",
+      "events": "Tadbirlar",
+      "customers": "Mijozlar",
+      "changelog": "Oʻzgarishlar tarixi",
+      "menus": "Menyular",
+      "decorations": "Bezaklar",
+      "tech": "Texnika va jihozlar",
+      "groups": {
+        "general": "Umumiy",
+        "event": "Tadbir",
+        "catalog": "Katalog"
+      },
+      "eventNav": {
+        "overview": "Umumiy koʻrinish",
+        "date": "Sana va mehmonlar",
+        "menu": "Menyu",
+        "tech": "Texnika va jihozlar",
+        "decoration": "Bezaklar",
+        "pdf": "PDF / Chop etish"
+      }
+    },
+    "navbar": {
+      "searchPlaceholder": "Qidirish...",
+      "searchAria": "Qidirish",
+      "themeToggle": "Mavzuni almashtirish",
+      "languageSwitcher": "Tilni oʻzgartirish"
+    },
+    "userMenu": {
+      "guest": "Mehmon",
+      "profile": "Profil",
+      "settings": "Sozlamalar",
+      "logout": "Chiqish",
+      "menuAria": "Foydalanuvchi menyusi"
+    },
+    "notifications": {
+      "title": "Bildirishnomalar",
+      "aria": "Bildirishnomalar",
+      "items": {
+        "newBookingTitle": "Yangi band qilish soʻrovi",
+        "newBookingDesc": "Asror ‘Toy Hall’ uchun soʻrov yubordi.",
+        "customerMessageTitle": "Mijozdan xabar",
+        "customerMessageDesc": "Dilshod xabaringizga javob qaytardi.",
+        "eventReminderTitle": "Tadbir eslatmasi",
+        "eventReminderDesc": "Toʻy tadbiri 2 kundan keyin."
+      }
+    },
+    "overview": {
+      "title": "Umumiy koʻrinish",
+      "subtitle": "Qaytib keldingiz — ish maydoningizning qisqacha holati.",
+      "stats": {
+        "upcomingEvents": "Yaqinlashayotgan tadbirlar",
+        "activeLocations": "Faol joylar",
+        "customers": "Mijozlar",
+        "totalBookings": "Jami bandlovlar"
+      },
+      "header": {
+        "range": "Soʻnggi 30 kun",
+        "newEvent": "Yangi tadbir",
+        "ranges": {
+          "7d": "Soʻnggi 7 kun",
+          "14d": "Soʻnggi 14 kun",
+          "30d": "Soʻnggi 30 kun",
+          "6m": "Soʻnggi 6 oy",
+          "1y": "Soʻnggi yil"
+        }
+      },
+      "trends": {
+        "vsLastMonth": "oʻtgan oyga nisbatan",
+        "newThisQuarter": "shu chorakda yangi",
+        "thisMonth": "shu oyda"
+      },
+      "chart": {
+        "title": "Bandlovlar dinamikasi",
+        "subtitle": "Tasdiqlangan bandlovlar, soʻnggi 8 oy"
+      },
+      "week": {
+        "title": "Shu hafta",
+        "subtitle": "Joylar boʻyicha boʻsh vaqtlar",
+        "free": "Boʻsh",
+        "booked": "Band"
+      },
+      "events": {
+        "title": "Yaqinlashayotgan tadbirlar",
+        "viewAll": "Barchasi",
+        "empty": "Hozircha yaqinlashayotgan tadbirlar yoʻq.",
+        "status": {
+          "scheduled": "Rejalashtirilgan",
+          "ongoing": "Davom etmoqda",
+          "completed": "Yakunlangan",
+          "cancelled": "Bekor qilingan"
+        }
+      },
+      "activity": {
+        "title": "Soʻnggi faollik"
+      }
+    },
+    "events": {
+      "title": "Tadbirlar",
+      "description": "Joylaringizdagi barcha rejalashtirilgan tadbirlar.",
+      "newAction": "Yangi tadbir",
+      "searchPlaceholder": "Tadbirlarni qidirish...",
+      "statusPlaceholder": "Holati",
+      "allStatuses": "Barcha holatlar",
+      "cityPlaceholder": "Shahar",
+      "allCities": "Barcha shaharlar",
+      "empty": "Tadbirlar topilmadi.",
+      "columns": {
+        "id": "ID",
+        "name": "Nomi",
+        "type": "Turi",
+        "date": "Sana",
+        "location": "Joy",
+        "guests": "Mehmonlar",
+        "status": "Holati"
+      },
+      "rowActions": {
+        "view": "Koʻrish",
+        "edit": "Tahrirlash",
+        "cancel": "Bekor qilish"
+      },
+      "status": {
+        "scheduled": "Rejalashtirilgan",
+        "ongoing": "Davom etmoqda",
+        "completed": "Yakunlandi",
+        "cancelled": "Bekor qilindi"
+      },
+      "timeSlot": {
+        "am": "Ertalab",
+        "pm": "Kechqurun"
+      },
+      "new": {
+        "steps": {
+          "basics": "Tadbiringiz",
+          "packages": "Paketlar"
+        },
+        "step1": {
+          "name": {
+            "title": "Tadbir nomi",
+            "description": "Tadbirga eslab qoladigan nom bering.",
+            "label": "Nomi",
+            "placeholder": "masalan: Asror toʻyi"
+          },
+          "location": {
+            "title": "Qaysi joy?",
+            "description": "Tadbir oʻtkaziladigan joyni tanlang.",
+            "placeholder": "Joyni tanlang"
+          },
+          "occasion": {
+            "title": "Tadbir turi?",
+            "description": "Mos turini tanlang."
+          },
+          "date": {
+            "title": "Qachon boʻladi?",
+            "description": "Tanlangan joyda band kunlar mavjud emas."
+          },
+          "guests": {
+            "title": "Nechta mehmon kutilmoqda?",
+            "description": "Buni keyinroq oʻzgartirish mumkin."
+          },
+          "message": {
+            "title": "Xabar",
+            "description": "Ushbu tadbir uchun izoh yoki maxsus talablarni qoʻshing.",
+            "label": "Xabar",
+            "placeholder": "masalan, vegetarian menyu, marosim uchun terrasaga kirish…"
+          }
+        },
+        "step2": {
+          "optionalHint": "Barcha bo‘limlar ixtiyoriy — faqat kerakli narsalarni tanlang.",
+          "menu": {
+            "title": "Menyu",
+            "description": "Bu joyda mavjud menyulardan birini tanlang."
+          },
+          "tech": {
+            "title": "Texnika va jihozlar",
+            "description": "Tadbir uchun qoʻshimcha jihozlarni qoʻshing."
+          },
+          "decoration": {
+            "title": "Bezaklar",
+            "description": "Tadbir uchun bezak variantlarini qoʻshing."
+          }
+        },
+        "menu": {
+          "empty": "Bu joyda hozircha menyu yoʻq. Menyusiz ham tadbir yaratishingiz mumkin.",
+          "loading": "Menyular yuklanmoqda…",
+          "perPerson": "1 kishiga"
+        },
+        "tech": {
+          "empty": "Bu joyda qoʻshimcha jihoz yoʻq.",
+          "loading": "Jihozlar yuklanmoqda…",
+          "perUnit": "/ dona",
+          "alreadyIncluded": {
+            "title": "Allaqachon kiritilgan",
+            "description": "Ushbu xizmatlar joy narxiga kiritilgan — qoʻshimcha toʻlovsiz."
+          }
+        },
+        "decoration": {
+          "empty": "Bu joyda hozircha bezaklar yoʻq.",
+          "loading": "Bezaklar yuklanmoqda…",
+          "perUnit": "/ dona"
+        },
+        "calendar": {
+          "weekdays": {
+            "mon": "Du",
+            "tue": "Se",
+            "wed": "Ch",
+            "thu": "Pa",
+            "fri": "Ju",
+            "sat": "Sh",
+            "sun": "Ya"
+          },
+          "legend": {
+            "free": "Bo'sh",
+            "booked": "Band",
+            "selected": "Tanlangan",
+            "past": "O'tgan",
+            "hours": "Ertalab 09:00–14:00 · Kechqurun 17:00–23:00"
+          },
+          "slots": {
+            "morning": "Ertalab",
+            "evening": "Kechqurun",
+            "morningHours": "09:00 – 14:00",
+            "eveningHours": "17:00 – 23:00",
+            "free": "Bo'sh",
+            "booked": "Band",
+            "selected": "Tanlangan"
+          },
+          "today": "Bugun",
+          "noSlot": "Slot tanlanmagan",
+          "summarySlot": "{slot} · {date}"
+        },
+        "summary": {
+          "title": "Tadbiringiz",
+          "edit": "Tahrirlash",
+          "guestsCount": "{count, plural, =1 {# mehmon} other {# mehmon}}",
+          "costTitle": "Taxminiy narx",
+          "perPerson": "1 kishiga",
+          "totalFrom": "Jami: dan"
+        },
+        "nav": {
+          "back": "Ortga",
+          "next": "Keyingi",
+          "create": "Tadbir yaratish"
+        },
+        "errors": {
+          "nameRequired": "Nomini kiriting (kamida 2 ta belgi)",
+          "locationRequired": "Joyni tanlang",
+          "dateRequired": "Sanani tanlang",
+          "submitFailed": "Tadbir yaratib boʻlmadi. Qaytadan urinib koʻring."
+        }
+      },
+      "occasions": {
+        "wedding": "Toʻy",
+        "conference": "Konferensiya",
+        "birthday": "Tugʻilgan kun",
+        "summer": "Yozgi bayram",
+        "evening": "Kechki tadbir",
+        "other": "Boshqa"
+      },
+      "detail": {
+        "occasion": "Tadbir turi",
+        "menu": "Menyu",
+        "tech": "Texnika va jihozlar",
+        "cost": "Taxminiy narx",
+        "noMenu": "Menyu hali tanlanmagan.",
+        "noTech": "Jihoz hali tanlanmagan.",
+        "perPerson": "1 kishiga",
+        "totalFrom": "Jami: dan",
+        "techTotal": "Jami",
+        "eventNo": "Tadbir #{id}",
+        "statGuests": "Mehmonlar",
+        "statCostPerPerson": "Narx / kishi",
+        "statEstimatedTotal": "Taxminiy jami",
+        "costMenuLine": "Menyu · {guests} × {price} so'm",
+        "costNote": "{price} so'm har bir kishiga · alohida sozlanadi",
+        "timelineTitle": "Holat",
+        "timelineCreated": "Yaratildi",
+        "timelineCurrent": "hozir",
+        "timelineAfter": "{date} dan keyin",
+        "cancelDialog": {
+          "title": "Tadbir bekor qilinsinmi?",
+          "description": "«{name}» tadbirini bekor qilmoqchimisiz? Bu amal tadbir holatini «Bekor qilingan»ga o‘zgartiradi.",
+          "confirm": "Ha, bekor qilish",
+          "dismiss": "Orqaga"
+        }
+      },
+      "pdf": {
+        "title": "Tadbir xulosasi",
+        "subtitle": "Tadbir tafsilotlarining chop etish uchun versiyasi.",
+        "openAction": "Chop etish / PDF eksport",
+        "generated": "{date} sanasida tayyorlandi"
+      },
+      "edit": {
+        "saved": "Saqlandi",
+        "saveFailed": "Oʻzgarishlarni saqlab boʻlmadi. Qaytadan urinib koʻring.",
+        "date": {
+          "title": "Sana va mehmonlar",
+          "description": "Tadbir sanasi va mehmonlar sonini oʻzgartiring."
+        },
+        "menu": {
+          "title": "Menyu",
+          "description": "Tadbir uchun tanlangan menyuni oʻzgartiring."
+        },
+        "tech": {
+          "title": "Texnika va jihozlar",
+          "description": "Tadbir uchun tanlangan jihozlarni oʻzgartiring."
+        },
+        "decoration": {
+          "title": "Bezaklar",
+          "description": "Tadbir uchun tanlangan bezaklarni oʻzgartiring."
+        }
+      }
+    },
+    "location": {
+      "title": "Joylar",
+      "description": "Siz boshqaradigan joylar va ulardagi bandlik faoliyati.",
+      "newAction": "Joy qoʻshish",
+      "searchPlaceholder": "Joylarni qidirish...",
+      "cityPlaceholder": "Shahar",
+      "allCities": "Barcha shaharlar",
+      "capacityPlaceholder": "Sigʻimi",
+      "anyCapacity": "Har qanday sigʻim",
+      "capacitySmall": "Kichik (< 150)",
+      "capacityMedium": "Oʻrtacha (150–299)",
+      "capacityLarge": "Katta (300+)",
+      "empty": "Joylar topilmadi.",
+      "columns": {
+        "id": "ID",
+        "name": "Nomi",
+        "city": "Shahar",
+        "address": "Manzil",
+        "capacity": "Sigʻimi",
+        "bookings": "Bandlovlar"
+      },
+      "rowActions": {
+        "view": "Koʻrish",
+        "edit": "Tahrirlash",
+        "delete": "Oʻchirish"
+      },
+      "onboarding": {
+        "title": "Joyingizni sozlang",
+        "subtitle": "Tadbirlarni boshqarishni boshlash uchun joy yarating.",
+        "name": "Joy nomi",
+        "address": "Manzil",
+        "capacity": "Sigʻim",
+        "city": "Shahar",
+        "cityNone": "Shaharni tanlang (ixtiyoriy)",
+        "submit": "Joy yaratish",
+        "submitting": "Yaratilmoqda…",
+        "error": "Joy yaratib boʻlmadi. Qayta urinib koʻring.",
+        "nameRequired": "Joy nomini kiriting.",
+        "addressRequired": "Manzilni kiriting.",
+        "capacityInvalid": "Sigʻimni kamida 1 qilib kiriting."
+      }
+    },
+    "customers": {
+      "title": "Mijozlar",
+      "description": "Joylaringizni band qilgan yoki soʻrov yuborgan kishilar.",
+      "newAction": "Mijoz qoʻshish",
+      "searchPlaceholder": "Mijozlarni qidirish...",
+      "activityPlaceholder": "Faollik",
+      "allCustomers": "Barcha mijozlar",
+      "activityActive": "Faol (3+ tadbir)",
+      "activityCasual": "Vaqti-vaqti bilan (1–2 tadbir)",
+      "activityNew": "Yangi (tadbirsiz)",
+      "sortPlaceholder": "Saralash",
+      "sortRecent": "Yangi qoʻshilganlar",
+      "sortOldest": "Eskidan boshlab",
+      "sortBookings": "Eng koʻp tadbir",
+      "sortName": "Ism (A–Z)",
+      "empty": "Mijozlar topilmadi.",
+      "columns": {
+        "id": "ID",
+        "name": "Ismi",
+        "email": "Email",
+        "phone": "Telefon",
+        "bookings": "Tadbirlar",
+        "joined": "Qoʻshilgan sana"
+      },
+      "rowActions": {
+        "view": "Koʻrish",
+        "message": "Xabar yozish",
+        "remove": "Oʻchirish"
+      }
+    },
+    "menus": {
+      "title": "Menyular",
+      "description": "Tadbirlarni rejalashtirishda taklif qilish uchun taom va ichimlik menyularini yarating.",
+      "newAction": "Menyu qoʻshish",
+      "loading": "Yuklanmoqda…",
+      "loadError": "Menyularni yuklab boʻlmadi",
+      "empty": "Hozircha menyu yoʻq. Tadbir yaratishda foydalanish uchun qoʻshing.",
+      "itemsTitle": "Menyu taomlari",
+      "noItems": "Bu menyuda hozircha taomlar yoʻq.",
+      "columns": {
+        "image": "Rasm",
+        "name": "Nomi",
+        "price": "1 kishiga",
+        "item": "Taom"
+      },
+      "rowActions": {
+        "edit": "Tahrirlash",
+        "delete": "Oʻchirish"
+      },
+      "form": {
+        "newTitle": "Menyu qoʻshish",
+        "editTitle": "Menyuni tahrirlash",
+        "name": "Nomi",
+        "description": "Tavsif",
+        "items": "Taomlar",
+        "addItem": "Taom qoʻshish",
+        "removeItem": "Taomni oʻchirish",
+        "price": "1 kishi uchun narx (soʻm)",
+        "image": "Rasm",
+        "imageHint": "Oʻzgartirish",
+        "save": "Saqlash",
+        "cancel": "Bekor qilish",
+        "nameRequired": "Nom kiriting (kamida 2 ta belgi).",
+        "priceInvalid": "Toʻgʻri narx kiriting.",
+        "itemsRequired": "Kamida bitta taom qoʻshing.",
+        "imageRequired": "Rasm qoʻshing."
+      }
+    },
+    "decorations": {
+      "title": "Bezaklar",
+      "description": "Tadbirlarni rejalashtirishda taklif qilish uchun bezak variantlarini yarating.",
+      "newAction": "Bezak qoʻshish",
+      "loading": "Yuklanmoqda…",
+      "loadError": "Bezaklarni yuklab boʻlmadi",
+      "empty": "Hozircha bezak yoʻq. Tadbir yaratishda foydalanish uchun qoʻshing.",
+      "columns": {
+        "image": "Rasm",
+        "name": "Nomi",
+        "price": "Narxi"
+      },
+      "rowActions": {
+        "edit": "Tahrirlash",
+        "delete": "Oʻchirish"
+      },
+      "form": {
+        "newTitle": "Bezak qoʻshish",
+        "editTitle": "Bezakni tahrirlash",
+        "name": "Nomi",
+        "description": "Tavsif",
+        "price": "Narxi (so'm)",
+        "image": "Rasm",
+        "imageHint": "Oʻzgartirish",
+        "save": "Saqlash",
+        "cancel": "Bekor qilish",
+        "nameRequired": "Nom kiriting (kamida 2 ta belgi).",
+        "priceInvalid": "Toʻgʻri narx kiriting.",
+        "imageRequired": "Rasm qoʻshing."
+      }
+    },
+    "tech": {
+      "title": "Texnika va jihozlar",
+      "description": "Tadbirlarni rejalashtirishda taklif qilish uchun jihozlarni yarating.",
+      "newAction": "Jihoz qoʻshish",
+      "loading": "Yuklanmoqda…",
+      "loadError": "Jihozlarni yuklab boʻlmadi",
+      "empty": "Hozircha jihoz yoʻq. Tadbir yaratishda foydalanish uchun qoʻshing.",
+      "columns": {
+        "image": "Rasm",
+        "name": "Nomi",
+        "price": "Narxi"
+      },
+      "rowActions": {
+        "edit": "Tahrirlash",
+        "delete": "Oʻchirish"
+      },
+      "form": {
+        "newTitle": "Jihoz qoʻshish",
+        "editTitle": "Jihozni tahrirlash",
+        "name": "Nomi",
+        "description": "Tavsif",
+        "price": "Narxi (so'm)",
+        "image": "Rasm",
+        "imageHint": "Oʻzgartirish",
+        "save": "Saqlash",
+        "cancel": "Bekor qilish",
+        "nameRequired": "Nom kiriting (kamida 2 ta belgi).",
+        "priceInvalid": "Toʻgʻri narx kiriting.",
+        "imageRequired": "Rasm qoʻshing."
+      }
+    },
+    "changelog": {
+      "title": "Oʻzgarishlar tarixi",
+      "description": "Tadbirlarga kiritilgan har bir oʻzgarish jurnali. Nimalar oʻzgarganini koʻrish uchun qatorni yoying.",
+      "export": "Jurnalni eksport qilish",
+      "empty": "Oʻzgarishlar topilmadi.",
+      "before": "Avval",
+      "after": "Keyin",
+      "tabs": {
+        "all": "Barchasi",
+        "created": "Yaratilgan",
+        "edited": "Tahrirlangan",
+        "deleted": "Oʻchirilgan"
+      },
+      "actions": {
+        "created": "Yaratilgan",
+        "edited": "Tahrirlangan",
+        "deleted": "Oʻchirilgan"
+      },
+      "columns": {
+        "action": "Amal",
+        "event": "Tadbir",
+        "manager": "Menejer",
+        "when": "Qachon",
+        "fields": "Maydonlar",
+        "field": "Maydon"
+      }
+    },
+    "requests": {
+      "title": "Soʻrovlar",
+      "description": "Bron qilish formasi orqali yuborilgan tadbir soʻrovlari.",
+      "sortNewest": "Saralash: yangi",
+      "export": "Eksport",
+      "empty": "Soʻrovlar topilmadi.",
+      "noSelection": "Soʻrov tanlanmagan.",
+      "guestsCount": "{count} mehmon",
+      "guestMessage": "Mehmon xabari",
+      "close": "Yopish",
+      "sections": {
+        "contact": "Aloqa va vaqt",
+        "event": "Tadbir",
+        "payment": "Toʻlov"
+      },
+      "tabs": {
+        "all": "Barchasi",
+        "new": "Yangi",
+        "reviewing": "Koʻrib chiqilmoqda",
+        "quoted": "Taklif",
+        "confirmed": "Tasdiqlangan",
+        "declined": "Rad etilgan"
+      },
+      "status": {
+        "new": "Yangi",
+        "reviewing": "Koʻrib chiqilmoqda",
+        "quoted": "Taklif",
+        "confirmed": "Tasdiqlangan",
+        "declined": "Rad etilgan"
+      },
+      "slot": {
+        "morning": "Ertalab",
+        "evening": "Kechqurun"
+      },
+      "fields": {
+        "phone": "Telefon",
+        "date": "Soʻralgan sana",
+        "slot": "Vaqt",
+        "menu": "Menyu",
+        "tech": "Texnika va jihozlar",
+        "guests": "Mehmonlar",
+        "total": "Toʻliq narx",
+        "submitted": "Yuborilgan"
+      },
+      "actions": {
+        "decline": "Rad etish",
+        "confirm": "Tasdiqlash"
+      },
+      "declineDialog": {
+        "title": "Bu soʻrov rad etilsinmi?",
+        "description": "{name} soʻrovi rad etilgan deb belgilanadi. Mehmonga soʻralgan vaqt band ekanligi haqida xabar beriladi. Buni bekor qilib boʻlmaydi.",
+        "confirm": "Soʻrovni rad etish",
+        "cancel": "Bekor qilish"
+      },
+      "confirmDialog": {
+        "title": "Bu bron tasdiqlansinmi?",
+        "description": "{name} soʻrovi tasdiqlangan va shartnoma tuzilgan deb belgilanadi hamda taqvimingizga qoʻshiladi.",
+        "confirm": "Bronni tasdiqlash",
+        "cancel": "Bekor qilish"
+      },
+      "banners": {
+        "confirmed": "Tasdiqlangan va shartnoma tuzilgan — taqvimga qoʻshildi.",
+        "declined": "Rad etilgan — soʻralgan vaqt band edi."
+      }
+    }
+  }
+}

@@ -3,6 +3,13 @@
 const { tenantScope } = require("./tenant-scope");
 
 const AUTHENTICATED_PERMISSIONS = [
+  // Venues: owners create/manage their own; reads are ownership-scoped by the
+  // tenant-scope middleware, and the venue controller forces `published` for
+  // anonymous storefront reads. No `delete` — venues are retired via `status`.
+  "api::venue.venue.find",
+  "api::venue.venue.findOne",
+  "api::venue.venue.create",
+  "api::venue.venue.update",
   "api::event.event.find",
   "api::event.event.findOne",
   "api::event.event.create",
@@ -34,19 +41,6 @@ const AUTHENTICATED_PERMISSIONS = [
   "plugin::upload.content-api.upload",
 ];
 
-async function ensureRole({ strapi, type, name, description }) {
-  const existing = await strapi.db
-    .query("plugin::users-permissions.role")
-    .findOne({ where: { type } });
-  if (existing) return existing;
-  const roleService = strapi.plugin("users-permissions").service("role");
-  await roleService.createRole({ name, description, type, permissions: {} });
-  strapi.log.info(`[ventry] Created '${name}' role`);
-  return strapi.db
-    .query("plugin::users-permissions.role")
-    .findOne({ where: { type } });
-}
-
 async function grantPermissions({ strapi, roleId, actions }) {
   for (const action of actions) {
     const existing = await strapi.db
@@ -65,13 +59,9 @@ module.exports = {
   async bootstrap({ strapi }) {
     strapi.documents.use(tenantScope(strapi));
 
-    await ensureRole({
-      strapi,
-      type: "owner",
-      name: "Owner",
-      description: "Venue owner who can manage their own venues",
-    });
-
+    // Every registered user (owner or customer) uses the built-in
+    // `authenticated` role. Ownership is enforced per-record by the
+    // tenant-scope middleware and the venue lifecycle, not by a distinct role.
     const authenticated = await strapi.db
       .query("plugin::users-permissions.role")
       .findOne({ where: { type: "authenticated" } });

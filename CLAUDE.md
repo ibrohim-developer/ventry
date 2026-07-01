@@ -32,7 +32,7 @@ There are **no test suites** in this repo — do not assume a test runner exists
 
 ### First-run / data setup (required, easy to miss)
 1. At `http://localhost:1337/admin`, create the root admin user.
-2. In **Settings → Users & Permissions → Roles → Public**, enable `find` + `findOne` on **Venue, City, Amenity**. The public storefront returns empty lists until this is done. (The `authenticated` and `owner` roles are wired up automatically — see CMS bootstrap below.)
+2. In **Settings → Users & Permissions → Roles → Public**, enable `find` + `findOne` on **Venue, City, Amenity**. The public storefront returns empty lists until this is done. (The `authenticated` role's permissions are granted automatically on boot — see CMS bootstrap below.)
 3. Optionally `docker compose up -d` for Postgres (5432) + Mailhog (SMTP 1025, UI 8025), then set `DATABASE_CLIENT=postgres` in `.env`.
 
 ## Architecture
@@ -75,9 +75,9 @@ shadcn-style primitives in `components/ui/` (Radix + `class-variance-authority`)
 
 ## CMS specifics (Strapi v5)
 
-- **Permissions bootstrap** — `apps/cms/src/index.js` runs on boot: creates the `owner` role and grants the `authenticated` role full CRUD on `event` + `location`. (Public Venue/City/Amenity perms are still manual — see setup above.)
-- **Lifecycles carry business logic** (not the controllers, which are plain core factories):
-  - `venue/.../lifecycles.js` — auto-assigns `owner` from the acting user; forces `status` to `pending_review` whenever an `owner`-role user creates/updates (owners can't self-publish). The `status` workflow is `draft → pending_review → published / rejected`.
+- **Permissions bootstrap** — `apps/cms/src/index.js` runs on boot: grants the built-in `authenticated` role CRUD on the tenant-owned types (`venue` create/read/update, plus `event`/`location`/`menu`/`tech-item`/`decoration`/`booking-request` and `upload`). There is **no separate `owner` role** — every registered user (owner or customer) is `authenticated`; per-record ownership is enforced by the tenant-scope middleware and the venue lifecycle, not by role. (Public Venue/City/Amenity read perms are still manual — see setup above.)
+- **Lifecycles carry business logic** (mostly — the `venue` controller additionally forces `status=published` on anonymous reads; other controllers are plain core factories):
+  - `venue/.../lifecycles.js` — auto-assigns `owner` from the acting user; forces `status` to `pending_review` whenever an authenticated end-user creates/updates (they can't self-publish). The `status` workflow is `draft → pending_review → published / rejected`. Anonymous storefront reads only ever see `published` venues (enforced in `venue/controllers/venue.js`); authenticated reads are ownership-scoped by `tenant-scope.js`.
   - `booking-request/.../lifecycles.js` — `afterCreate` emails the venue owner and (if provided) the customer; `beforeCreate` defaults `status` to `new`.
 - **Database** switches on `DATABASE_CLIENT` (`config/database.js`): SQLite at `apps/cms/.tmp/data.db` by default, Postgres in prod.
 - **Email** uses the nodemailer provider → Mailhog in dev (`config/plugins.js`). Custom register fields `fullName`, `phone`, `ownerIntent` are allow-listed there.

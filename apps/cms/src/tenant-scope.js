@@ -4,10 +4,15 @@ const { errors } = require("@strapi/utils");
 
 /**
  * Content types that belong to a single tenant, mapped to the relation field
- * that holds their owner. Everything else (venue, city, amenity, uploads,
- * users) is left unscoped.
+ * that holds their owner. Everything else (city, amenity, uploads, users) is
+ * left unscoped.
+ *
+ * `venue` is scoped so that authenticated end-users can only read/update/delete
+ * venues they own — the venue controller separately forces `status=published`
+ * for anonymous (public storefront) reads, which bypass this middleware.
  */
 const OWNED = {
+  "api::venue.venue": "owner",
   "api::location.location": "owner",
   "api::event.event": "owner",
   "api::menu.menu": "owner",

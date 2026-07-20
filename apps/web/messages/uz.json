@@ -700,5 +700,197 @@
         "declined": "Rad etilgan — soʻralgan vaqt band edi."
       }
     }
+  },
+  "sf": {
+    "header": {
+      "signIn": "Kirish",
+      "createProfile": "Kompaniya profilini yarating",
+      "menu": "Menyu",
+      "menuForCustomers": "Mijozlar uchun",
+      "signInOrRegister": "Kirish yoki roʻyxatdan oʻtish",
+      "helpCenter": "Yordam markazi",
+      "forBusiness": "Biznes uchun"
+    },
+    "hero": {
+      "title": "Tadbiringizga munosib joyni toping.",
+      "subtitle": "Soatbay band qilinadigan tanlangan maydonlar — toʻylar, taqdimotlar, kechki ovqatlar va orasidagi barcha tadbirlar uchun."
+    },
+    "search": {
+      "where": "Qayerda",
+      "wherePlaceholder": "Shahar yoki tuman",
+      "eventType": "Tadbir turi",
+      "eventTypePlaceholder": "Istalgan tadbir",
+      "anyEventType": "Istalgan tadbir",
+      "guests": "Mehmonlar",
+      "submit": "Qidirish",
+      "noLocation": "Mos joy topilmadi",
+      "noType": "Mos tur topilmadi"
+    },
+    "featured": {
+      "title": "Ushbu mavsum tanlovi",
+      "subtitle": "Muharrirlarimiz tanlagan maydonlar.",
+      "viewAll": "Barchasini koʻrish"
+    },
+    "how": {
+      "title": "Uch qadamda band qiling.",
+      "steps": {
+        "1": { "num": "01", "title": "Qidiring", "body": "Joylashuv, tadbir turi va mehmonlar soni boʻyicha mos maydonlarni toping." },
+        "2": { "num": "02", "title": "Solishtiring", "body": "Suratlar, imkoniyatlar va sigʻimni koʻrib, oʻzingizga mosini tanlang." },
+        "3": { "num": "03", "title": "Band qiling", "body": "Soʻrov yuboring — joy egasi tafsilotlarni tasdiqlash uchun bogʻlanadi." }
+      }
+    },
+    "owners": {
+      "badge": "Maydon egalari uchun",
+      "title": "Joyingizni ulashing. Oʻz shartlaringizda daromad oling.",
+      "body": "Maydoningizni bepul joylashtiring va tadbir oʻtkazish uchun ideal joy izlayotgan minglab odamlarga yeting. Narx, mavjudlik va har bir bandlik ustidan nazorat sizda qoladi.",
+      "cta": "Joyingizni joylashtiring",
+      "note": "Joylashtirish bepul · oylik toʻlovlarsiz",
+      "steps": {
+        "1": { "num": "1", "title": "Profil yarating", "body": "Maydoningizni suratlar, sigʻim va narx bilan bir necha daqiqada joylashtiring." },
+        "2": { "num": "2", "title": "Soʻrovlarni qabul qiling", "body": "Mehmonlar sana va tafsilotlar bilan bandlik soʻrovi yuboradi." },
+        "3": { "num": "3", "title": "Tasdiqlang va oʻtkazing", "body": "Sizga mos soʻrovlarni tasdiqlang va tadbirni oʻtkazing." }
+      }
+    },
+    "results": {
+      "count": "{count} ta joy · soatbay band qiling",
+      "hideMap": "Xaritani yashirish",
+      "showMap": "Xaritani koʻrsatish",
+      "empty": "Bu shartlarga mos joy topilmadi. Qidiruvni oʻzgartirib koʻring."
+    },
+    "detail": {
+      "about": "Maydon haqida",
+      "amenities": "Imkoniyatlar",
+      "location": "Joylashuvi",
+      "reviews": "Sharhlar",
+      "otherVenues": "Boshqa maydonlar",
+      "viewAllReviews": "Barchasini koʻrish",
+      "noReviews": "Hali sharhlar yoʻq.",
+      "capacityUpTo": "{max} kishigacha",
+      "capacityRange": "{min}–{max} kishi"
+    },
+    "booking": {
+      "title": "Tadbirni band qiling",
+      "subtitle": "Maxsus sana va vaqtni tanlang.",
+      "noPayment": "Hozircha toʻlov olinmaydi"
+    },
+    "footer": {
+      "tagline": "Tadbiringizga munosib joyni toping va soatbay band qiling.",
+      "customers": "Mijozlar uchun",
+      "owners": "Egalar uchun",
+      "company": "Kompaniya",
+      "browse": "Joylarni koʻrish",
+      "help": "Yordam markazi",
+      "listVenue": "Joyingizni joylashtiring",
+      "login": "Kirish",
+      "about": "Biz haqimizda",
+      "rights": "Barcha huquqlar himoyalangan."
+    },
+    "auth": {
+      "loginHeading": "Xush kelibsiz",
+      "loginSubheading": "Davom etish uchun hisobingizga kiring.",
+      "registerHeading": "Hisob yarating",
+      "registerSubheading": "Bir daqiqada roʻyxatdan oʻting va maydon band qilishni boshlang.",
+      "google": "Google bilan davom etish",
+      "apple": "Apple bilan davom etish",
+      "socialSoon": "Ijtimoiy tarmoq orqali kirish tez orada qoʻshiladi.",
+      "orEmail": "yoki email orqali",
+      "name": "Ism familiya",
+      "namePlaceholder": "Ismingiz",
+      "email": "Email",
+      "emailPlaceholder": "siz@email.com",
+      "phone": "Telefon",
+      "phonePlaceholder": "+998 90 123 45 67",
+      "password": "Parol",
+      "forgot": "Unutdingizmi?",
+      "forgotSoon": "Parolni tiklash funksiyasi tez orada qoʻshiladi.",
+      "pwLoginPlaceholder": "Parolingiz",
+      "pwRegisterPlaceholder": "Kamida 8 ta belgi",
+      "showPassword": "Parolni koʻrsatish",
+      "hidePassword": "Parolni yashirish",
+      "iAmOwner": "Men maydon egasiman",
+      "loginSubmit": "Kirish",
+      "registerSubmit": "Roʻyxatdan oʻtish",
+      "toLoginPrompt": "Hisobingiz bormi?",
+      "toLogin": "Kirish",
+      "toRegisterPrompt": "Hisobingiz yoʻqmi?",
+      "toRegister": "Roʻyxatdan oʻtish",
+      "terms": "Davom etish orqali siz Foydalanish shartlari va Maxfiylik siyosatiga rozilik bildirasiz.",
+      "brandBadge": "1 200+ tanlangan maydon",
+      "brandTitle": "Har bir tadbir uchun mukammal joy.",
+      "brandSubtitle": "Toʻylardan korporativ uchrashuvlargacha — shahardagi eng yaxshi maydonlarni kashf eting, band qiling va nishonlang.",
+      "brandSocial": "10 000+ tadbir muvaffaqiyatli oʻtkazildi"
+    },
+    "hosts": {
+      "tag": "Mezbonlar uchun",
+      "navFeatures": "Imkoniyatlar",
+      "navHow": "Qanday ishlaydi",
+      "lookingForEvent": "Tadbir izlayapsizmi?",
+      "startFree": "Bepul boshlash",
+      "heroBadge": "24 soat ichida birinchi soʻrovingizni oling",
+      "heroTitle": "Maydoningizni toʻla band qiling.",
+      "heroSubtitle": "Maydoningizni eng yaxshi tadbir tashkilotchilari oldida namoyish eting. Soʻrovlar, kalendar va mijozlarni bitta paneldan boshqaring — komissiya faqat band qilingani uchun.",
+      "heroCtaPrimary": "Kompaniya profilini yarating",
+      "heroCtaSecondary": "Panelni koʻrish",
+      "heroCheck1": "Roʻyxatdan oʻtish bepul",
+      "heroCheck2": "Oylik toʻlov yoʻq",
+      "monthRevenue": "Bu oy daromad",
+      "stats": {
+        "1": { "value": "1 200+", "label": "Faol maydonlar" },
+        "2": { "value": "48 000", "label": "Yillik band qilish" },
+        "3": { "value": "4 soat", "label": "Oʻrtacha javob vaqti" },
+        "4": { "value": "8%", "label": "Shaffof komissiya" }
+      },
+      "howEyebrow": "Qanday ishlaydi",
+      "howTitle": "Uch qadamda birinchi bronni oling.",
+      "howSteps": {
+        "1": { "title": "Profil yarating", "body": "Maydoningiz, suratlar, sigʻim va imkoniyatlarni kiriting. Bir necha daqiqada efirga chiqasiz." },
+        "2": { "title": "Soʻrovlarni oling", "body": "Tashkilotchilar maxsus sana va vaqt uchun soʻrov yuboradi. Hammasi bitta panelda." },
+        "3": { "title": "Tasdiqlang va boshqaring", "body": "Bir bosishda tasdiqlang, kalendar avtomatik yangilanadi, toʻlov xavfsiz oʻtadi." }
+      },
+      "showcaseEyebrow": "Ventry paneli",
+      "showcaseTitle": "Bitta panel. Toʻliq nazorat.",
+      "showcaseSubtitle": "Soʻrovlardan kalendar va daromad tahliligacha — maydoningizni boshqarish uchun kerakli hamma narsa shu yerda.",
+      "featuresTitle": "Mezbonlik uchun yaratilgan.",
+      "features": {
+        "1": { "title": "Soʻrovlar markazi", "body": "Barcha bron soʻrovlari bitta tartibli roʻyxatda. Bir bosishda qabul yoki rad eting." },
+        "2": { "title": "Aqlli kalendar", "body": "Tasdiqlangan bronlar kalendarga avtomatik tushadi. Ikki marta band qilish boʻlmaydi." },
+        "3": { "title": "Daromad tahlili", "body": "Toʻldirilganlik, daromad va trendlarni real vaqtda kuzating." },
+        "4": { "title": "Mijozlar bazasi", "body": "Har bir tashkilotchi va oʻtgan tadbirlar tarixi bir joyda saqlanadi." },
+        "5": { "title": "Xavfsiz toʻlov", "body": "Toʻlovlar himoyalangan, bron tasdiqlangach avtomatik oʻtkaziladi." },
+        "6": { "title": "Bildirishnomalar", "body": "Yangi soʻrov yoki xabar kelganda darhol email orqali ogohlantiramiz." }
+      },
+      "testimonialQuote": "Ventrygacha bronlarni qoʻlda kuzatardik. Endi soʻrovlar bitta joyga keladi, kalendar avtomatik yangilanadi — toʻldirilganlik darajamiz uch oyda 40% oshdi.",
+      "testimonialName": "Kamola Rashidova",
+      "testimonialRole": "Sable Hall egasi",
+      "testimonialStats": {
+        "1": { "value": "+40%", "label": "Toʻldirilganlik" },
+        "2": { "value": "4 soat", "label": "Oʻrtacha javob" },
+        "3": { "value": "120+", "label": "Yillik tadbir" },
+        "4": { "value": "4.9", "label": "Oʻrtacha reyting" }
+      },
+      "pricingEyebrow": "Narxlar",
+      "pricingTitle": "Faqat band qilingani uchun toʻlaysiz.",
+      "pricingSubtitle": "Roʻyxatdan oʻtish, profil va panel butunlay bepul. Tasdiqlangan har bir bron uchun shaffof komissiya olamiz — yashirin toʻlovlarsiz.",
+      "pricePoints": {
+        "1": "Profil va eʼlon joylashtirish bepul",
+        "2": "Panel, kalendar va tahlil bepul",
+        "3": "Komissiya faqat tasdiqlangan bron uchun",
+        "4": "Istalgan vaqtda bekor qilish mumkin"
+      },
+      "commissionLabel": "Bron komissiyasi",
+      "commissionValue": "8%",
+      "commissionSub": "tasdiqlangan har bir bron uchun",
+      "pricingCta": "Kompaniya profilini yarating",
+      "pricingNote": "Karta kerak emas · Bir daqiqada tayyor",
+      "finalTitle": "Maydoningizni bugun joylashtiring.",
+      "finalSubtitle": "Ism va telefon raqamingizni qoldiring — profil yaratishni boshlash uchun siz bilan bogʻlanamiz.",
+      "finalNamePlaceholder": "Ismingiz",
+      "finalPhonePlaceholder": "+998 90 123 45 67",
+      "finalSubmit": "Boshlash",
+      "footerTag": "Mezbonlar uchun",
+      "footerSearch": "Tadbir izlash",
+      "footerHelp": "Yordam",
+      "footerPrivacy": "Maxfiylik"
+    }
   }
 }

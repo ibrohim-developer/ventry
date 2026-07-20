@@ -1,8 +1,8 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { VenueCard } from "@/components/VenueCard";
-import { VenueFilters } from "@/components/VenueFilters";
-import { VenueMapToggle } from "@/components/VenueMapToggle";
-import { listAmenities, listCities, listVenues } from "@/lib/venues";
+import { VenueTile } from "@/components/storefront/VenueTile";
+import { VenuesSplit } from "@/components/storefront/VenuesSplit";
+import type { MapPoint } from "@/components/VenueMap";
+import { listVenues } from "@/lib/venues";
 import type { VenueType } from "@/lib/types";
 
 type SearchParams = {
@@ -11,7 +11,6 @@ type SearchParams = {
   capacity?: string;
   priceMax?: string;
   amenities?: string | string[];
-  map?: string;
   page?: string;
 };
 
@@ -33,75 +32,23 @@ export default async function VenuesPage({
   const amenities = Array.isArray(sp.amenities) ? sp.amenities : sp.amenities ? [sp.amenities] : [];
 
   let venues: Awaited<ReturnType<typeof listVenues>>["data"] = [];
-  let cities: Awaited<ReturnType<typeof listCities>> = [];
-  let amenityOpts: Awaited<ReturnType<typeof listAmenities>> = [];
   let error: string | null = null;
 
   try {
-    const [v, c, a] = await Promise.all([
-      listVenues({
-        city: sp.city,
-        type,
-        capacity: sp.capacity ? Number(sp.capacity) : undefined,
-        priceMax: sp.priceMax ? Number(sp.priceMax) : undefined,
-        amenities,
-        page: sp.page ? Number(sp.page) : 1,
-      }),
-      listCities(),
-      listAmenities(),
-    ]);
+    const v = await listVenues({
+      city: sp.city,
+      type,
+      capacity: sp.capacity ? Number(sp.capacity) : undefined,
+      priceMax: sp.priceMax ? Number(sp.priceMax) : undefined,
+      amenities,
+      page: sp.page ? Number(sp.page) : 1,
+    });
     venues = v.data;
-    cities = c;
-    amenityOpts = a;
   } catch (e) {
     error = e instanceof Error ? e.message : "Strapi unreachable";
   }
 
-  const showMap = sp.map === "1";
-
-  return (
-    <div className="mx-auto max-w-6xl px-4 py-8">
-      <div className="grid grid-cols-1 lg:grid-cols-[280px_1fr] gap-8">
-        <aside>
-          <VenueFilters cities={cities} amenities={amenityOpts} />
-        </aside>
-
-        <section>
-          <div className="flex items-center justify-between mb-4">
-            <h1 className="text-2xl font-semibold">{t("nav.venues")}</h1>
-            <VenueMapToggle showMap={showMap} />
-          </div>
-
-          {error && (
-            <div className="rounded-md bg-amber-50 border border-amber-200 p-4 text-sm text-amber-800 mb-4">
-              {error}
-            </div>
-          )}
-
-          {showMap && venues.length > 0 && (
-            <div className="mb-6">
-              {/* Map is a client component, lazy-loaded below */}
-              <VenueMapClientWrapper venues={venues} />
-            </div>
-          )}
-
-          {venues.length === 0 ? (
-            <p className="text-neutral-500">{t("search.noResults")}</p>
-          ) : (
-            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5">
-              {venues.map((v) => <VenueCard key={v.id} venue={v} />)}
-            </div>
-          )}
-        </section>
-      </div>
-    </div>
-  );
-}
-
-// Server -> client boundary: this wrapper just passes venues to the client map.
-import { VenueMap } from "@/components/VenueMap";
-function VenueMapClientWrapper({ venues }: { venues: Awaited<ReturnType<typeof listVenues>>["data"] }) {
-  const points = venues
+  const points: MapPoint[] = venues
     .filter((v) => v.location?.lat && v.location?.lng)
     .map((v) => ({
       id: v.id,
@@ -110,5 +57,35 @@ function VenueMapClientWrapper({ venues }: { venues: Awaited<ReturnType<typeof l
       lat: v.location!.lat!,
       lng: v.location!.lng!,
     }));
-  return <VenueMap points={points} height={400} />;
+
+  if (error) {
+    return (
+      <div className="mx-auto max-w-[1240px] px-6 py-10 md:px-12">
+        <div className="rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm text-amber-800">
+          {error}
+        </div>
+      </div>
+    );
+  }
+
+  if (venues.length === 0) {
+    return (
+      <div className="mx-auto max-w-[1240px] px-6 py-24 text-center md:px-12">
+        <p className="text-lg text-espace-mute">{t("sf.results.empty")}</p>
+      </div>
+    );
+  }
+
+  return (
+    <VenuesSplit count={venues.length} points={points}>
+      {venues.map((v) => (
+        <VenueTile
+          key={v.id}
+          venue={v}
+          variant="list"
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 340px"
+        />
+      ))}
+    </VenuesSplit>
+  );
 }

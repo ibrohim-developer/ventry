@@ -18,11 +18,13 @@ export function VenueMap({
   height = 400,
   center,
   zoom,
+  className,
 }: {
   points: MapPoint[];
-  height?: number;
+  height?: number | string;
   center?: [number, number];
   zoom?: number;
+  className?: string;
 }) {
   const apiKey = process.env.NEXT_PUBLIC_YANDEX_MAPS_API_KEY;
 
@@ -41,7 +43,7 @@ export function VenueMap({
 
   return (
     <YMaps query={{ apikey: apiKey, lang: "ru_RU" }}>
-      <div className="overflow-hidden rounded-md border border-neutral-200">
+      <div className={className ?? "overflow-hidden rounded-md border border-neutral-200"}>
         <Map
           defaultState={{ center: mapCenter, zoom: zoom ?? (points.length > 1 ? 11 : 14) }}
           width="100%"

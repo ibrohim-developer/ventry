@@ -16,6 +16,12 @@ const schema = z.object({
   message: z.string().optional(),
 });
 
+const fieldClass =
+  "w-full rounded-xl border border-espace-line-3 bg-white px-3.5 py-2.5 text-sm text-espace-ink outline-none transition placeholder:text-espace-hint focus:border-espace-ink";
+const labelClass =
+  "mb-1.5 block text-[11px] font-bold uppercase tracking-[0.05em] text-espace-hint";
+const errorClass = "mt-1 text-xs text-red-600";
+
 export function BookingRequestForm({
   venueDocumentId,
   venueTitle,
@@ -32,7 +38,7 @@ export function BookingRequestForm({
     handleSubmit,
     formState: { errors, isSubmitting },
     reset,
-  } = useForm<Record<string, any>>();
+  } = useForm<Record<string, unknown>>();
 
   const onSubmit = handleSubmit(async (raw) => {
     setValidationError(null);
@@ -61,60 +67,58 @@ export function BookingRequestForm({
   });
 
   if (submitState === "ok") {
-    return <p className="rounded-md bg-emerald-50 border border-emerald-200 p-3 text-sm text-emerald-800">{t("booking.success")}</p>;
+    return (
+      <p className="rounded-xl border border-emerald-200 bg-emerald-50 p-3.5 text-sm text-emerald-800">
+        {t("booking.success")}
+      </p>
+    );
   }
 
   return (
-    <form onSubmit={onSubmit} className="space-y-3">
-      <h3 className="font-semibold">{t("booking.title")}</h3>
-
+    <form onSubmit={onSubmit} className="space-y-3.5">
       <div>
-        <label className="block text-xs font-medium mb-1">{t("booking.eventDate")}</label>
-        <input type="date" className="w-full rounded-md border border-neutral-300 px-3 py-2 text-sm" {...register("eventDate")} />
-        {errors.eventDate && <p className="text-xs text-red-600 mt-1">{errors.eventDate.message as string}</p>}
+        <label className={labelClass}>{t("booking.eventDate")}</label>
+        <input type="date" className={fieldClass} {...register("eventDate")} />
+        {errors.eventDate && <p className={errorClass}>{errors.eventDate.message as string}</p>}
       </div>
 
       <div>
-        <label className="block text-xs font-medium mb-1">{t("booking.guestCount")}</label>
-        <input type="number" min={1} className="w-full rounded-md border border-neutral-300 px-3 py-2 text-sm" {...register("guestCount")} />
-        {errors.guestCount && <p className="text-xs text-red-600 mt-1">{errors.guestCount.message as string}</p>}
+        <label className={labelClass}>{t("booking.guestCount")}</label>
+        <input type="number" min={1} className={fieldClass} {...register("guestCount")} />
+        {errors.guestCount && <p className={errorClass}>{errors.guestCount.message as string}</p>}
       </div>
 
       <div>
-        <label className="block text-xs font-medium mb-1">{t("booking.contactName")}</label>
-        <input className="w-full rounded-md border border-neutral-300 px-3 py-2 text-sm" {...register("contactName")} />
-        {errors.contactName && <p className="text-xs text-red-600 mt-1">{errors.contactName.message as string}</p>}
+        <label className={labelClass}>{t("booking.contactName")}</label>
+        <input className={fieldClass} {...register("contactName")} />
+        {errors.contactName && <p className={errorClass}>{errors.contactName.message as string}</p>}
       </div>
 
       <div>
-        <label className="block text-xs font-medium mb-1">{t("booking.contactPhone")}</label>
-        <input type="tel" placeholder="+998 ..." className="w-full rounded-md border border-neutral-300 px-3 py-2 text-sm" {...register("contactPhone")} />
-        {errors.contactPhone && <p className="text-xs text-red-600 mt-1">{errors.contactPhone.message as string}</p>}
+        <label className={labelClass}>{t("booking.contactPhone")}</label>
+        <input type="tel" placeholder="+998 ..." className={fieldClass} {...register("contactPhone")} />
+        {errors.contactPhone && <p className={errorClass}>{errors.contactPhone.message as string}</p>}
       </div>
 
       <div>
-        <label className="block text-xs font-medium mb-1">{t("booking.contactEmail")}</label>
-        <input type="email" className="w-full rounded-md border border-neutral-300 px-3 py-2 text-sm" {...register("contactEmail")} />
+        <label className={labelClass}>{t("booking.contactEmail")}</label>
+        <input type="email" className={fieldClass} {...register("contactEmail")} />
       </div>
 
       <div>
-        <label className="block text-xs font-medium mb-1">{t("booking.message")}</label>
-        <textarea rows={3} className="w-full rounded-md border border-neutral-300 px-3 py-2 text-sm" {...register("message")} />
+        <label className={labelClass}>{t("booking.message")}</label>
+        <textarea rows={3} className={fieldClass} {...register("message")} />
       </div>
 
-      {validationError && (
-        <p className="text-sm text-red-600">{validationError}</p>
-      )}
-      {submitState === "error" && (
-        <p className="text-sm text-red-600">{t("booking.error")}</p>
-      )}
+      {validationError && <p className="text-sm text-red-600">{validationError}</p>}
+      {submitState === "error" && <p className="text-sm text-red-600">{t("booking.error")}</p>}
 
       <button
         type="submit"
         disabled={isSubmitting}
-        className="w-full rounded-md bg-brand-600 px-4 py-2 text-white font-medium hover:bg-brand-700 disabled:opacity-60"
+        className="h-[54px] w-full rounded-[13px] bg-espace-ink text-base font-semibold text-white transition hover:bg-black disabled:opacity-60"
       >
-        {isSubmitting ? t("common.loading") : t("booking.submit")}
+        {isSubmitting ? t("common.loading") : t("venue.bookNow")}
       </button>
     </form>
   );

@@ -65,6 +65,28 @@ const config: Config = {
           800: "#1e40af",
           900: "#1e3a8a",
         },
+        // Espace storefront palette (customer-facing browse/book UI).
+        // Warm, near-black ink on cream — kept separate from the shadcn
+        // dashboard tokens above so restyling the storefront never touches it.
+        espace: {
+          ink: "#1A1A1A",
+          slate: "#54524C",
+          gray: "#6B6960",
+          mute: "#8A887F",
+          faint: "#9A988F",
+          hint: "#A8A6A0",
+          line: "#EEECE7",
+          "line-2": "#ECEAE4",
+          "line-3": "#E4E2DC",
+          edge: "#DAD7D0",
+          cream: "#F6F5F2",
+          "cream-2": "#FBFAF6",
+          "cream-3": "#F4F3F0",
+          panel: "#F2F0EB",
+          sand: "#C4915E",
+          star: "#F2A83B",
+          map: "#F1EFEA",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -73,6 +95,7 @@ const config: Config = {
       },
       fontFamily: {
         sans: ["var(--font-sans)", "system-ui", "sans-serif"],
+        display: ["var(--font-espace)", "var(--font-sans)", "system-ui", "sans-serif"],
         mono: [
           "var(--font-mono)",
           "ui-monospace",
@@ -89,10 +112,15 @@ const config: Config = {
           from: { height: "var(--radix-accordion-content-height)" },
           to: { height: "0" },
         },
+        rise: {
+          from: { opacity: "0", transform: "translateY(16px)" },
+          to: { opacity: "1", transform: "none" },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        rise: "rise 0.6s ease both",
       },
     },
   },

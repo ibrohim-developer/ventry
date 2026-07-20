@@ -700,5 +700,197 @@
         "declined": "Declined — requested slot was unavailable."
       }
     }
+  },
+  "sf": {
+    "header": {
+      "signIn": "Sign in",
+      "createProfile": "Create a company profile",
+      "menu": "Menu",
+      "menuForCustomers": "For customers",
+      "signInOrRegister": "Sign in or register",
+      "helpCenter": "Help center",
+      "forBusiness": "For business"
+    },
+    "hero": {
+      "title": "Find the right place for your event.",
+      "subtitle": "Hand-picked venues you can book by the hour — for weddings, presentations, dinners, and everything in between."
+    },
+    "search": {
+      "where": "Where",
+      "wherePlaceholder": "City or district",
+      "eventType": "Event type",
+      "eventTypePlaceholder": "Any event",
+      "anyEventType": "Any event",
+      "guests": "Guests",
+      "submit": "Search",
+      "noLocation": "No match found",
+      "noType": "No type found"
+    },
+    "featured": {
+      "title": "This season's picks",
+      "subtitle": "Venues chosen by our editors.",
+      "viewAll": "View all"
+    },
+    "how": {
+      "title": "Book in three steps.",
+      "steps": {
+        "1": { "num": "01", "title": "Search", "body": "Find the right venues by location, event type, and guest count." },
+        "2": { "num": "02", "title": "Compare", "body": "Browse photos, amenities, and capacity to choose your match." },
+        "3": { "num": "03", "title": "Book", "body": "Send a request — the owner reaches out to confirm the details." }
+      }
+    },
+    "owners": {
+      "badge": "For venue owners",
+      "title": "Share your space. Earn on your own terms.",
+      "body": "List your venue for free and reach thousands of people searching for the perfect place to host. Pricing, availability, and every booking stay under your control.",
+      "cta": "List your space",
+      "note": "Listing is free · no monthly fees",
+      "steps": {
+        "1": { "num": "1", "title": "Create a profile", "body": "List your venue with photos, capacity, and price in minutes." },
+        "2": { "num": "2", "title": "Receive requests", "body": "Guests send booking requests with a date and the details." },
+        "3": { "num": "3", "title": "Confirm and host", "body": "Approve the requests that fit and host your event." }
+      }
+    },
+    "results": {
+      "count": "{count} places · book by the hour",
+      "hideMap": "Hide map",
+      "showMap": "Show map",
+      "empty": "No places match these filters. Try adjusting your search."
+    },
+    "detail": {
+      "about": "About the venue",
+      "amenities": "Amenities",
+      "location": "Location",
+      "reviews": "Reviews",
+      "otherVenues": "Other venues",
+      "viewAllReviews": "View all",
+      "noReviews": "No reviews yet.",
+      "capacityUpTo": "up to {max} guests",
+      "capacityRange": "{min}–{max} guests"
+    },
+    "booking": {
+      "title": "Book your event",
+      "subtitle": "Pick an exact date and time.",
+      "noPayment": "No payment taken yet"
+    },
+    "footer": {
+      "tagline": "Find the right place and book it by the hour.",
+      "customers": "For customers",
+      "owners": "For owners",
+      "company": "Company",
+      "browse": "Browse venues",
+      "help": "Help center",
+      "listVenue": "List your space",
+      "login": "Sign in",
+      "about": "About us",
+      "rights": "All rights reserved."
+    },
+    "auth": {
+      "loginHeading": "Welcome back",
+      "loginSubheading": "Sign in to your account to continue.",
+      "registerHeading": "Create an account",
+      "registerSubheading": "Register in a minute and start booking venues.",
+      "google": "Continue with Google",
+      "apple": "Continue with Apple",
+      "socialSoon": "Social sign-in is coming soon.",
+      "orEmail": "or with email",
+      "name": "Full name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "you@email.com",
+      "phone": "Phone",
+      "phonePlaceholder": "+998 90 123 45 67",
+      "password": "Password",
+      "forgot": "Forgot?",
+      "forgotSoon": "Password reset is coming soon.",
+      "pwLoginPlaceholder": "Your password",
+      "pwRegisterPlaceholder": "At least 8 characters",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "iAmOwner": "I'm a venue owner",
+      "loginSubmit": "Sign in",
+      "registerSubmit": "Register",
+      "toLoginPrompt": "Already have an account?",
+      "toLogin": "Sign in",
+      "toRegisterPrompt": "No account yet?",
+      "toRegister": "Register",
+      "terms": "By continuing you agree to the Terms of Use and Privacy Policy.",
+      "brandBadge": "1,200+ curated venues",
+      "brandTitle": "The perfect place for every event.",
+      "brandSubtitle": "From weddings to corporate meetings — discover, book, and celebrate at the city's best venues.",
+      "brandSocial": "10,000+ events successfully hosted"
+    },
+    "hosts": {
+      "tag": "For hosts",
+      "navFeatures": "Features",
+      "navHow": "How it works",
+      "lookingForEvent": "Looking for a venue?",
+      "startFree": "Start free",
+      "heroBadge": "Get your first request within 24 hours",
+      "heroTitle": "Fill your venue.",
+      "heroSubtitle": "Put your venue in front of the best event organizers. Manage requests, calendar, and clients from one panel — commission only on completed bookings.",
+      "heroCtaPrimary": "Create a company profile",
+      "heroCtaSecondary": "See the panel",
+      "heroCheck1": "Registration is free",
+      "heroCheck2": "No monthly fees",
+      "monthRevenue": "Revenue this month",
+      "stats": {
+        "1": { "value": "1,200+", "label": "Active venues" },
+        "2": { "value": "48,000", "label": "Bookings per year" },
+        "3": { "value": "4 hours", "label": "Average response time" },
+        "4": { "value": "8%", "label": "Transparent commission" }
+      },
+      "howEyebrow": "How it works",
+      "howTitle": "Your first booking in three steps.",
+      "howSteps": {
+        "1": { "title": "Create a profile", "body": "Add your venue, photos, capacity, and amenities. You're live in minutes." },
+        "2": { "title": "Receive requests", "body": "Organizers send requests for a specific date and time. All in one panel." },
+        "3": { "title": "Confirm and manage", "body": "Confirm in one click, the calendar updates automatically, payment is secure." }
+      },
+      "showcaseEyebrow": "The Ventry panel",
+      "showcaseTitle": "One panel. Full control.",
+      "showcaseSubtitle": "From requests to calendar and revenue analytics — everything to run your venue is here.",
+      "featuresTitle": "Built for hosting.",
+      "features": {
+        "1": { "title": "Request center", "body": "Every booking request in one tidy list. Accept or decline in a single click." },
+        "2": { "title": "Smart calendar", "body": "Confirmed bookings land on the calendar automatically. No double bookings." },
+        "3": { "title": "Revenue analytics", "body": "Track occupancy, revenue, and trends in real time." },
+        "4": { "title": "Client base", "body": "Every organizer and their past-event history kept in one place." },
+        "5": { "title": "Secure payment", "body": "Payments are protected and transferred automatically once a booking is confirmed." },
+        "6": { "title": "Notifications", "body": "We alert you by email the moment a new request or message arrives." }
+      },
+      "testimonialQuote": "Before Ventry we tracked bookings by hand. Now requests land in one place and the calendar updates itself — our occupancy rose 40% in three months.",
+      "testimonialName": "Kamola Rashidova",
+      "testimonialRole": "Owner, Sable Hall",
+      "testimonialStats": {
+        "1": { "value": "+40%", "label": "Occupancy" },
+        "2": { "value": "4 hours", "label": "Avg. response" },
+        "3": { "value": "120+", "label": "Events per year" },
+        "4": { "value": "4.9", "label": "Average rating" }
+      },
+      "pricingEyebrow": "Pricing",
+      "pricingTitle": "You only pay for completed bookings.",
+      "pricingSubtitle": "Registration, profile, and panel are completely free. We take a transparent commission on each confirmed booking — no hidden fees.",
+      "pricePoints": {
+        "1": "Profile and listing are free",
+        "2": "Panel, calendar, and analytics are free",
+        "3": "Commission only on confirmed bookings",
+        "4": "Cancel anytime"
+      },
+      "commissionLabel": "Booking commission",
+      "commissionValue": "8%",
+      "commissionSub": "per confirmed booking",
+      "pricingCta": "Create a company profile",
+      "pricingNote": "No card required · Ready in a minute",
+      "finalTitle": "List your venue today.",
+      "finalSubtitle": "Leave your name and phone number — we'll reach out to help you set up your profile.",
+      "finalNamePlaceholder": "Your name",
+      "finalPhonePlaceholder": "+998 90 123 45 67",
+      "finalSubmit": "Get started",
+      "footerTag": "For hosts",
+      "footerSearch": "Find a venue",
+      "footerHelp": "Help",
+      "footerPrivacy": "Privacy"
+    }
   }
 }
